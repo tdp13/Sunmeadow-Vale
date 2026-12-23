@@ -1,0 +1,6 @@
+{
+  "name": "Sunmeadow Vale",
+  "description": "A cozy 2D pixel-art farming game with crop planting, animal care, a bustling village market, retro chiptune music, seasonal festivals, and daily quests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
