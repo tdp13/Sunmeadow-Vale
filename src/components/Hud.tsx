@@ -55,8 +55,16 @@ export function Hud({
     <div className="pointer-events-none fixed inset-0 z-10 flex flex-col justify-between p-2.5 sm:p-3">
       {/* Top Bar */}
       <div className="flex flex-wrap items-start justify-between gap-2">
-        {/* Left: Season, Day, Clock, Gold & Stamina */}
+        {/* Left: Brand Crest, Season, Day, Clock, Gold & Stamina */}
         <div className="wood-bar pointer-events-auto flex items-center gap-3 px-3 py-1.5 text-[#fff6e0]">
+          <div className="hidden h-9 w-9 shrink-0 overflow-hidden rounded-full border-2 border-[#2b180e] bg-[#f4e6c9] sm:block">
+            <img
+              src="/src/assets/images/sunmeadow_vale_logo_1798034453581.jpg"
+              alt="Sunmeadow Vale"
+              referrerPolicy="no-referrer"
+              className="h-full w-full scale-[1.32] object-cover object-[50%_46%]"
+            />
+          </div>
           <div className="flex flex-col leading-tight">
             <div className="flex items-center gap-1.5 text-sm font-bold whitespace-nowrap">
               <WeatherIcon className="h-4 w-4 text-[#ffd86b]" />
